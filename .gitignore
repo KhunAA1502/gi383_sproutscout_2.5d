@@ -140,3 +140,49 @@ Assets/Materials.meta
 Assets/prop3D.meta
 gi383_sproutscout_2.5d/
 ProjectSettings/ProjectSettings.asset
+Assets/Assets/Scripts/Player/PlayerCombat.cs
+Assets/Assets/Scripts/Player/PlayerCombat.cs.meta
+Assets/Assets/Scripts/Player/PlayerFarming.cs
+Assets/Assets/Scripts/Player/PlayerFarming.cs.meta
+Assets/Assets/Scripts/Player.meta
+Assets/Assets/Scripts.meta
+Assets/Character/Plant/bean0.1.png.meta
+Assets/Character/Plant/bean1.1.png.meta
+Assets/Character/Plant/bean2.1.png.meta
+Assets/MaterialOldVegetable/Plant/PlantPrefab.prefab
+Assets/Prefabs/Enemy/Enemy.prefab
+Assets/Prefabs/UI/ItemSlot.prefab
+Assets/Prefabs/Bean_Projectile.prefab
+Assets/Scenes/Floor01.unity
+Assets/Scenes/SafeZone 1.unity
+Assets/Scenes/SafeZone 1.unity.meta
+Assets/Scenes/SafeZone.unity
+Assets/Scripts/Data/InventoryManager.cs
+Assets/Scripts/Data/PickupItem.cs
+Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset
+Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset
+Assets/Scripts/ItemSO/Seed/Bean_Seed.asset
+Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset
+Assets/Scripts/ItemSO/001_Bean 1.asset
+Assets/Scripts/ItemSO/001_Bean 1.asset.meta
+Assets/Scripts/ItemSO/001_Bean.asset
+Assets/Scripts/ItemSO/001_Bean.asset.meta
+Assets/Scripts/ItemSO/002_Bean_Seed.asset
+Assets/Scripts/ItemSO/002_Bean_Seed.asset.meta
+Assets/Scripts/ItemSO/002_Carrot 1.asset
+Assets/Scripts/ItemSO/002_Carrot 1.asset.meta
+Assets/Scripts/ItemSO/002_Carrot.asset
+Assets/Scripts/ItemSO/002_Carrot.asset.meta
+Assets/Scripts/ItemSO/Malee.meta
+Assets/Scripts/Plant/Plant Controller.cs
+Assets/Scripts/PlantSO/BeanData.asset
+Assets/Scripts/Player/PlayerCombat.cs
+Assets/Scripts/Wave/WaveMamager.prefab
+Assets/Scripts/WaveSO/WaveData001.asset
+Assets/Scripts/Weapons/RangedWeapon/Bean.cs
+Assets/Scripts/Weapons/WeaponPlatform.cs
+Assets/Scripts/ItemSlot.cs
+Assets/001_SeedDatabase.asset
+Assets/001_SeedDatabase.asset.meta
+Assets/Assets.meta
+ProjectSettings/ProjectSettings.asset

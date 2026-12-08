@@ -12,7 +12,7 @@ public class PlantController : MonoBehaviour
 
     public Vector2 gridPosition; // เพิ่มตัวแปรเก็บพิกัดตัวเอง
     public PlantSpawnerUI spawner; // เพิ่มตัวแปรอ้างอิงถึงตัวคุมการวาง
-    public Farmland farmland; // เพิ่มตัวแปรอ้างอิงถึงพื้นที่ปลูก
+    public Farmland farmland;
 
     private GameObject currentVisual;
     private int currentStage = 0; // 0=Seed, 1=Seedling, 2=Mature
@@ -121,27 +121,29 @@ public class PlantController : MonoBehaviour
 
     void CollectPlant()
     {
+        if (data == null || data.harvestItem == null) return;
+
         if (harvestSFX != null)
         {
             AudioSource.PlayClipAtPoint(harvestSFX, transform.position);
         }
 
-        // ถ้ามี farmland ให้ใช้ farmland.HarvestPlant()
         if (farmland != null)
         {
             farmland.HarvestPlant(this);
         }
         else
         {
-            // Fallback สำหรับกรณีไม่มี farmland (backward compatibility)
             InventoryManager inventory = FindFirstObjectByType<InventoryManager>();
-            if (inventory != null && data != null && data.harvestItem != null)
+            if (inventory != null)
             {
                 inventory.AddItem(data.harvestItem, 1);
             }
 
-            // คืนพื้นที่ว่างให้ Grid
-            if (spawner != null) spawner.FreeTile(gridPosition);
+            if (spawner != null)
+            {
+                spawner.FreeTile(gridPosition);
+            }
 
             Destroy(gameObject);
         }
