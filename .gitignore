@@ -187,3 +187,1416 @@ Assets/001_SeedDatabase.asset.meta
 Assets/Assets.meta
 ProjectSettings/ProjectSettings.asset
 Assets/Character/Plant/bean1.1.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Animations/Runestone.controller.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.mat
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.mat.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.png
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.mat
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.mat.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.png
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_17.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_17.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_18.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_18.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_20.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_20.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_4.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_4.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_7.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_7.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scripts/AddColorEffect.cs
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scripts/AddColorEffect.cs.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Shaders/AdditiveParticles.shader
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Shaders/AdditiveParticles.shader.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Animations.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/ReadMe.pdf
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/ReadMe.pdf.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scenes.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scripts.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Shaders.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Sprites.meta
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Down.anim
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Down.anim.meta
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Up.anim
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Up.anim.meta
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Down.anim
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Down.anim.meta
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Side.anim
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Side.anim.meta
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Up.anim
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Up.anim.meta
+Assets/Assets/Anim/Player/Player.controller
+Assets/Assets/Anim/Player/Player.controller.meta
+Assets/Assets/Anim/Player/Player_Idel.meta
+Assets/Assets/Anim/Player/Player_Walk.meta
+Assets/Assets/Anim/Player.meta
+Assets/Assets/ESC Menu/Canvas.prefab
+Assets/Assets/ESC Menu/Canvas.prefab.meta
+Assets/Assets/ESC Menu/ESC.unity
+Assets/Assets/ESC Menu/ESC.unity.meta
+Assets/Assets/ESC Menu/PauseMenu.cs
+Assets/Assets/ESC Menu/PauseMenu.cs.meta
+Assets/Assets/HUD UI/Canvas.prefab
+Assets/Assets/HUD UI/Canvas.prefab.meta
+Assets/Assets/HUD UI/Game Manager Bean.prefab
+Assets/Assets/HUD UI/Game Manager Bean.prefab.meta
+Assets/Assets/HUD UI/Game Manager.prefab
+Assets/Assets/HUD UI/Game Manager.prefab.meta
+Assets/Assets/HUD UI/plant.prefab
+Assets/Assets/HUD UI/plant.prefab.meta
+Assets/Assets/HUD UI/Plate.png
+Assets/Assets/HUD UI/Plate.png.meta
+Assets/Assets/HUD UI/Player.png
+Assets/Assets/HUD UI/Player.png.meta
+Assets/Assets/HUD UI/Soul.png
+Assets/Assets/HUD UI/Soul.png.meta
+Assets/Assets/HUD UI/TabMoney.png
+Assets/Assets/HUD UI/TabMoney.png.meta
+Assets/Assets/Itemdata/New Item Data 1.asset
+Assets/Assets/Itemdata/New Item Data 1.asset.meta
+Assets/Assets/Itemdata/New Item Data tomato bean.asset
+Assets/Assets/Itemdata/New Item Data tomato bean.asset.meta
+Assets/Assets/Main Screen/bg.png
+Assets/Assets/Main Screen/bg.png.meta
+Assets/Assets/Main Screen/BG1.png
+Assets/Assets/Main Screen/BG1.png.meta
+Assets/Assets/Main Screen/BGGame.png
+Assets/Assets/Main Screen/BGGame.png.meta
+Assets/Assets/Main Screen/brown.png
+Assets/Assets/Main Screen/brown.png.meta
+Assets/Assets/Main Screen/brown_pressed.png
+Assets/Assets/Main Screen/brown_pressed.png.meta
+Assets/Assets/Main Screen/Dustmotes.prefab
+Assets/Assets/Main Screen/Dustmotes.prefab.meta
+Assets/Assets/Main Screen/logo.png
+Assets/Assets/Main Screen/logo.png.meta
+Assets/Assets/Main Screen/MainMenu.cs
+Assets/Assets/Main Screen/MainMenu.cs.meta
+Assets/Assets/Main Screen/OneLittleFont-Full SDF.asset
+Assets/Assets/Main Screen/OneLittleFont-Full SDF.asset.meta
+Assets/Assets/Main Screen/OneLittleFont-Full.otf
+Assets/Assets/Main Screen/OneLittleFont-Full.otf.meta
+Assets/Assets/Main Screen/PressKey UI.cs
+Assets/Assets/Main Screen/PressKey UI.cs.meta
+Assets/Assets/Main Screen/PulseEffect.cs
+Assets/Assets/Main Screen/PulseEffect.cs.meta
+Assets/Assets/Main Screen/Pumkinmush.png
+Assets/Assets/Main Screen/Pumkinmush.png.meta
+Assets/Assets/Main Screen/tan_inlay.png
+Assets/Assets/Main Screen/tan_inlay.png.meta
+Assets/Assets/Main Screen/yellow.png
+Assets/Assets/Main Screen/yellow.png.meta
+Assets/Assets/Material Vegetable/Materials/2.mat
+Assets/Assets/Material Vegetable/Materials/2.mat.meta
+Assets/Assets/Material Vegetable/Materials/222222.mat
+Assets/Assets/Material Vegetable/Materials/222222.mat.meta
+Assets/Assets/Material Vegetable/Plant/BeanData.asset
+Assets/Assets/Material Vegetable/Plant/BeanData.asset.meta
+Assets/Assets/Material Vegetable/Plant/PlantPrefab.prefab.meta
+Assets/Assets/Material Vegetable/Plant/TomatoData.asset
+Assets/Assets/Material Vegetable/Plant/TomatoData.asset.meta
+Assets/Assets/Material Vegetable/Plant/TomatoPlantPrefab.prefab
+Assets/Assets/Material Vegetable/Plant/TomatoPlantPrefab.prefab.meta
+Assets/Assets/Material Vegetable/1.png
+Assets/Assets/Material Vegetable/1.png.meta
+Assets/Assets/Material Vegetable/2 1.png
+Assets/Assets/Material Vegetable/2 1.png.meta
+Assets/Assets/Material Vegetable/2.png
+Assets/Assets/Material Vegetable/2.png.meta
+Assets/Assets/Material Vegetable/2221.png
+Assets/Assets/Material Vegetable/2221.png.meta
+Assets/Assets/Material Vegetable/222222.png
+Assets/Assets/Material Vegetable/222222.png.meta
+Assets/Assets/Material Vegetable/31fa134182386577.png
+Assets/Assets/Material Vegetable/31fa134182386577.png.meta
+Assets/Assets/Material Vegetable/Bean.prefab
+Assets/Assets/Material Vegetable/Bean.prefab.meta
+Assets/Assets/Material Vegetable/f8f0b67f578987cf.png
+Assets/Assets/Material Vegetable/f8f0b67f578987cf.png.meta
+Assets/Assets/Material Vegetable/flower.mat
+Assets/Assets/Material Vegetable/flower.mat.meta
+Assets/Assets/Material Vegetable/Materials.meta
+Assets/Assets/Material Vegetable/New Material.mat
+Assets/Assets/Material Vegetable/New Material.mat.meta
+Assets/Assets/Material Vegetable/Plant.meta
+Assets/Assets/Material Vegetable/Plant_Bean.prefab
+Assets/Assets/Material Vegetable/Plant_Bean.prefab.meta
+Assets/Assets/Material Vegetable/Plant_tomato.prefab
+Assets/Assets/Material Vegetable/Plant_tomato.prefab.meta
+Assets/Assets/Material Vegetable/Tomato.prefab
+Assets/Assets/Material Vegetable/Tomato.prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Mature_Model_Prefab .prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Mature_Model_Prefab .prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Prefab.prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Prefab.prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Seed_Model_Prefab.prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Seed_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Sprout_Model_Prefab.prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Sprout_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Enemy/Enemy.prefab
+Assets/Assets/Prefabs/Enemy/Enemy.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean/Bean_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Bean/Bean_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean/Bean_Projectile.prefab
+Assets/Assets/Prefabs/Plant/Bean/Bean_Projectile.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean/Bean_Weapon_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Bean/Bean_Weapon_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Mature_Model_Prefab .prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Mature_Model_Prefab .prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Seed_Model_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Seed_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Sprout_Model_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Sprout_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Tomato/Tomato_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Tomato/Tomato_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean.meta
+Assets/Assets/Prefabs/Plant/Carrot.meta
+Assets/Assets/Prefabs/Plant/Tomato.meta
+Assets/Assets/Prefabs/UI/ItemSlot.prefab
+Assets/Assets/Prefabs/UI/ItemSlot.prefab.meta
+Assets/Assets/Prefabs/Bean.prefab
+Assets/Assets/Prefabs/Bean.prefab.meta
+Assets/Assets/Prefabs/Bean_Projectile.prefab
+Assets/Assets/Prefabs/Bean_Projectile.prefab.meta
+Assets/Assets/Prefabs/C.prefab
+Assets/Assets/Prefabs/C.prefab.meta
+Assets/Assets/Prefabs/Canvas (1).prefab
+Assets/Assets/Prefabs/Canvas (1).prefab.meta
+Assets/Assets/Prefabs/Capsule.prefab
+Assets/Assets/Prefabs/Capsule.prefab.meta
+Assets/Assets/Prefabs/Carrot.meta
+Assets/Assets/Prefabs/Enemy.meta
+Assets/Assets/Prefabs/Plant.meta
+Assets/Assets/Prefabs/Player.prefab
+Assets/Assets/Prefabs/Player.prefab.meta
+Assets/Assets/Prefabs/SeedDrop_BeanSeed.prefab
+Assets/Assets/Prefabs/SeedDrop_BeanSeed.prefab.meta
+Assets/Assets/Prefabs/TutorialsCanvas.prefab
+Assets/Assets/Prefabs/TutorialsCanvas.prefab.meta
+Assets/Assets/Prefabs/UI.meta
+Assets/Assets/Sakura_Cqz/material/sakura_flower 1.mat
+Assets/Assets/Sakura_Cqz/material/sakura_flower 1.mat.meta
+Assets/Assets/Sakura_Cqz/material/sakura_flower.mat
+Assets/Assets/Sakura_Cqz/material/sakura_flower.mat.meta
+Assets/Assets/Sakura_Cqz/material/sakura_stem.mat
+Assets/Assets/Sakura_Cqz/material/sakura_stem.mat.meta
+Assets/Assets/Sakura_Cqz/model/AnyConv.com__563.fbx
+Assets/Assets/Sakura_Cqz/model/AnyConv.com__563.fbx.meta
+Assets/Assets/Sakura_Cqz/model/sakura_cqz 1.fbx
+Assets/Assets/Sakura_Cqz/model/sakura_cqz 1.fbx.meta
+Assets/Assets/Sakura_Cqz/model/sakura_cqz.fbx
+Assets/Assets/Sakura_Cqz/model/sakura_cqz.fbx.meta
+Assets/Assets/Sakura_Cqz/prefab/sakura_cqz.prefab
+Assets/Assets/Sakura_Cqz/prefab/sakura_cqz.prefab.meta
+Assets/Assets/Sakura_Cqz/texture/Materials/sakura_stem.mat
+Assets/Assets/Sakura_Cqz/texture/Materials/sakura_stem.mat.meta
+Assets/Assets/Sakura_Cqz/texture/AnyConv.com__30.fbx
+Assets/Assets/Sakura_Cqz/texture/AnyConv.com__30.fbx.meta
+Assets/Assets/Sakura_Cqz/texture/Materials.meta
+Assets/Assets/Sakura_Cqz/texture/New Material 1.mat
+Assets/Assets/Sakura_Cqz/texture/New Material 1.mat.meta
+Assets/Assets/Sakura_Cqz/texture/New Material.mat
+Assets/Assets/Sakura_Cqz/texture/New Material.mat.meta
+Assets/Assets/Sakura_Cqz/texture/sakura_flower.png
+Assets/Assets/Sakura_Cqz/texture/sakura_flower.png.meta
+Assets/Assets/Sakura_Cqz/texture/sakura_stem.png
+Assets/Assets/Sakura_Cqz/texture/sakura_stem.png.meta
+Assets/Assets/Sakura_Cqz/material.meta
+Assets/Assets/Sakura_Cqz/model.meta
+Assets/Assets/Sakura_Cqz/prefab.meta
+Assets/Assets/Sakura_Cqz/texture.meta
+Assets/Assets/Sakura_noriben/Materials/Material.001.mat
+Assets/Assets/Sakura_noriben/Materials/Material.001.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.002.mat
+Assets/Assets/Sakura_noriben/Materials/Material.002.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.003.mat
+Assets/Assets/Sakura_noriben/Materials/Material.003.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.004.mat
+Assets/Assets/Sakura_noriben/Materials/Material.004.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.005.mat
+Assets/Assets/Sakura_noriben/Materials/Material.005.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.006.mat
+Assets/Assets/Sakura_noriben/Materials/Material.006.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.007.mat
+Assets/Assets/Sakura_noriben/Materials/Material.007.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.008.mat
+Assets/Assets/Sakura_noriben/Materials/Material.008.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.009.mat
+Assets/Assets/Sakura_noriben/Materials/Material.009.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.010.mat
+Assets/Assets/Sakura_noriben/Materials/Material.010.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.011.mat
+Assets/Assets/Sakura_noriben/Materials/Material.011.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.012.mat
+Assets/Assets/Sakura_noriben/Materials/Material.012.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.013.mat
+Assets/Assets/Sakura_noriben/Materials/Material.013.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.014.mat
+Assets/Assets/Sakura_noriben/Materials/Material.014.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.015.mat
+Assets/Assets/Sakura_noriben/Materials/Material.015.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.016.mat
+Assets/Assets/Sakura_noriben/Materials/Material.016.mat.meta
+Assets/Assets/Sakura_noriben/Materials/No Name.mat
+Assets/Assets/Sakura_noriben/Materials/No Name.mat.meta
+Assets/Assets/Sakura_noriben/1231.fbx
+Assets/Assets/Sakura_noriben/1231.fbx.meta
+Assets/Assets/Sakura_noriben/Materials.meta
+Assets/Assets/Sakura_noriben/model.fbx
+Assets/Assets/Sakura_noriben/model.fbx.meta
+Assets/Assets/Sakura_noriben/norachan_text.fbx
+Assets/Assets/Sakura_noriben/norachan_text.fbx.meta
+Assets/Assets/Sakura_noriben/SakuraMat.mat
+Assets/Assets/Sakura_noriben/SakuraMat.mat.meta
+Assets/Assets/Sakura_noriben/SakuraNora.prefab
+Assets/Assets/Sakura_noriben/SakuraNora.prefab.meta
+Assets/Assets/Sakura_noriben/SakuraParticle.prefab
+Assets/Assets/Sakura_noriben/SakuraParticle.prefab.meta
+Assets/Assets/Sakura_noriben/SakuraShower.prefab
+Assets/Assets/Sakura_noriben/SakuraShower.prefab.meta
+Assets/Assets/Sakura_noriben/SakurashowerWind.prefab
+Assets/Assets/Sakura_noriben/SakurashowerWind.prefab.meta
+Assets/Assets/Sakura_noriben/SakuraTex.png
+Assets/Assets/Sakura_noriben/SakuraTex.png.meta
+Assets/Assets/Scripts/Camerafollow/CameraFollow.cs
+Assets/Assets/Scripts/Core/Character.cs
+Assets/Assets/Scripts/Core/GameManager.cs
+Assets/Assets/Scripts/Core/IDamageable.cs
+Assets/Assets/Scripts/Data/HotbarController.cs
+Assets/Assets/Scripts/Data/Inventory.cs
+Assets/Assets/Scripts/Data/InventoryDisplay.cs
+Assets/Assets/Scripts/Data/InventorySlot.cs
+Assets/Assets/Scripts/Data/InventoryUIUpdater.cs
+Assets/Assets/Scripts/Enemy/Enemy.cs
+Assets/Assets/Scripts/Enemy/EnemyAttack.cs
+Assets/Assets/Scripts/Enemy/EnemyData.cs
+Assets/Assets/Scripts/Enemy/EnemyMovement.cs
+Assets/Assets/Scripts/Enemy 1/MonsterAI.cs
+Assets/Assets/Scripts/EnemySO/Enemy001.asset
+Assets/Assets/Scripts/EnemySO/Enemy001.asset.meta
+Assets/Assets/Scripts/Item/IteamData.cs
+Assets/Assets/Scripts/Item/SeedDatabase.cs
+Assets/Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset.meta
+Assets/Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset.meta
+Assets/Assets/Scripts/ItemSO/Seed/Bean_Seed.asset.meta
+Assets/Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset.meta
+Assets/Assets/Scripts/ItemSO/003_Carrot.asset
+Assets/Assets/Scripts/ItemSO/003_Carrot.asset.meta
+Assets/Assets/Scripts/ItemSO/BeanData.asset
+Assets/Assets/Scripts/ItemSO/BeanData.asset.meta
+Assets/Assets/Scripts/ItemSO/RangedWeapon.meta
+Assets/Assets/Scripts/ItemSO/Seed.meta
+Assets/Assets/Scripts/ItemSO/tomatoData.asset
+Assets/Assets/Scripts/ItemSO/tomatoData.asset.meta
+Assets/Assets/Scripts/Plant/Farmland.cs
+Assets/Assets/Scripts/Plant/PlantData.cs
+Assets/Assets/Scripts/Plant/PlantSpawner.cs
+Assets/Assets/Scripts/PlantSO/BeanData.asset.meta
+Assets/Assets/Scripts/PlantSO/TomatoData.asset
+Assets/Assets/Scripts/PlantSO/TomatoData.asset.meta
+Assets/Assets/Scripts/Player/PlayerController.cs
+Assets/Assets/Scripts/Player/PlayerMovement.cs
+Assets/Assets/Scripts/UI/UIManager.cs
+Assets/Assets/Scripts/UI/Win.cs
+Assets/Assets/Scripts/Wave/WaveData.cs
+Assets/Assets/Scripts/Wave/WaveMamager.prefab.meta
+Assets/Assets/Scripts/Wave/WaveManager.cs
+Assets/Assets/Scripts/WaveSO/WaveData001.asset
+Assets/Assets/Scripts/WaveSO/WaveData001.asset.meta
+Assets/Assets/Scripts/Weapons/MeleeWeapon/MeleeWeapon.cs
+Assets/Assets/Scripts/Weapons/RangedWeapon/Carrot.cs
+Assets/Assets/Scripts/Weapons/RangedWeapon/Projectile.cs
+Assets/Assets/Scripts/Weapons/RangedWeapon/RangedWeapon.cs
+Assets/Assets/Scripts/Weapons/ItemWorld.cs
+Assets/Assets/Scripts/Weapons/MeleeWeapon.meta
+Assets/Assets/Scripts/Weapons/RangedWeapon.meta
+Assets/Assets/Scripts/Weapons/Weapon.cs
+Assets/Assets/Scripts/Camerafollow.meta
+Assets/Assets/Scripts/Core.meta
+Assets/Assets/Scripts/Data.meta
+Assets/Assets/Scripts/Enemy 1.meta
+Assets/Assets/Scripts/Enemy.meta
+Assets/Assets/Scripts/EnemySO.meta
+Assets/Assets/Scripts/Item.meta
+Assets/Assets/Scripts/ItemSO.meta
+Assets/Assets/Scripts/LevelInitializer.cs
+Assets/Assets/Scripts/Loading Screen.cs
+Assets/Assets/Scripts/Plant.meta
+Assets/Assets/Scripts/PlantSO.meta
+Assets/Assets/Scripts/SceneTeleport.cs
+Assets/Assets/Scripts/TutorialController.cs
+Assets/Assets/Scripts/UI.meta
+Assets/Assets/Scripts/Wave.meta
+Assets/Assets/Scripts/WaveSO.meta
+Assets/Assets/Scripts/Weapons.meta
+Assets/Assets/Settings/Scenes/URP2DSceneTemplate.unity
+Assets/Assets/Settings/Scenes/URP2DSceneTemplate.unity.meta
+Assets/Assets/Settings/Lit2DSceneTemplate.scenetemplate
+Assets/Assets/Settings/Lit2DSceneTemplate.scenetemplate.meta
+Assets/Assets/Settings/Renderer2D.asset
+Assets/Assets/Settings/Renderer2D.asset.meta
+Assets/Assets/Settings/Scenes.meta
+Assets/Assets/Settings/UniversalRP.asset
+Assets/Assets/Settings/UniversalRP.asset.meta
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+Assets/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+Assets/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials.meta
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta
+Assets/Assets/TextMesh Pro/Resources/Sprite Assets.meta
+Assets/Assets/TextMesh Pro/Resources/Style Sheets.meta
+Assets/Assets/TextMesh Pro/Resources/TMP Settings.asset
+Assets/Assets/TextMesh Pro/Resources/TMP Settings.asset.meta
+Assets/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+Assets/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.json
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.json.meta
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.png
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.png.meta
+Assets/Assets/TextMesh Pro/Fonts.meta
+Assets/Assets/TextMesh Pro/Resources.meta
+Assets/Assets/TextMesh Pro/Shaders.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack.png
+Assets/Assets/TileMap/Character/Attack/BeanAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack.prefab
+Assets/Assets/TileMap/Character/Attack/BeanAttack.prefab.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack0.1.png
+Assets/Assets/TileMap/Character/Attack/BeanAttack0.1.png.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack1.png
+Assets/Assets/TileMap/Character/Attack/BeanAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/CarrotAttack.png
+Assets/Assets/TileMap/Character/Attack/CarrotAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/CarrotAttack1.png
+Assets/Assets/TileMap/Character/Attack/CarrotAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack.png
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack1.png
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack2.png
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack2.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.prefab
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.prefab.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack1.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack2.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack2.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack3.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack3.png.meta
+Assets/Assets/TileMap/Character/FinalMC/IconMC.png
+Assets/Assets/TileMap/Character/FinalMC/IconMC.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown01.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown01.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown02.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown02.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown03.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown03.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown04.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown04.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp01.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp01.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp02.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp02.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp03.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp03.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp04.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp04.png.meta
+Assets/Assets/TileMap/Character/MC/Image.controller
+Assets/Assets/TileMap/Character/MC/Image.controller.meta
+Assets/Assets/TileMap/Character/MC/TipAnimation.anim
+Assets/Assets/TileMap/Character/MC/TipAnimation.anim.meta
+Assets/Assets/TileMap/Character/MC/WalkUp01.png.meta
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV1.png
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV1.png.meta
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV2.png
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV2.png.meta
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV3.png
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV3.png.meta
+Assets/Assets/TileMap/Character/Plant/bean0.1.png
+Assets/Assets/TileMap/Character/Plant/bean0.1.png.meta
+Assets/Assets/TileMap/Character/Plant/bean0.1.prefab
+Assets/Assets/TileMap/Character/Plant/bean0.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/bean1.1.png
+Assets/Assets/TileMap/Character/Plant/bean1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/bean1.1.prefab
+Assets/Assets/TileMap/Character/Plant/bean1.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/bean2.1.png
+Assets/Assets/TileMap/Character/Plant/bean2.1.prefab
+Assets/Assets/TileMap/Character/Plant/bean2.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/carrot1.1.png
+Assets/Assets/TileMap/Character/Plant/carrot1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/carrot2.1.png
+Assets/Assets/TileMap/Character/Plant/carrot2.1.png.meta
+Assets/Assets/TileMap/Character/Plant/carrotV.2.png
+Assets/Assets/TileMap/Character/Plant/carrotV.2.png.meta
+Assets/Assets/TileMap/Character/Plant/carrotV.2.prefab
+Assets/Assets/TileMap/Character/Plant/carrotV.2.prefab.meta
+Assets/Assets/TileMap/Character/Plant/long_bean1.1.png
+Assets/Assets/TileMap/Character/Plant/long_bean1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/long_bean2.1.png
+Assets/Assets/TileMap/Character/Plant/long_bean2.1.png.meta
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.png
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.png.meta
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.prefab
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.prefab.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.png
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.png.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.prefab
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.png
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.prefab
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.png
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.png.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.prefab
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.prefab.meta
+Assets/Assets/TileMap/Character/Attack.meta
+Assets/Assets/TileMap/Character/FinalMC.meta
+Assets/Assets/TileMap/Character/Monsters.meta
+Assets/Assets/TileMap/Character/Plant.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test 1.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test 1.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_02.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_02.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_03.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_03.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_04.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_04.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_05.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_05.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/หิน.png
+Assets/Assets/TileMap/Dirt/Sprite/หิน.png.meta
+Assets/Assets/TileMap/Dirt/DirtWet.mat
+Assets/Assets/TileMap/Dirt/DirtWet.mat.meta
+Assets/Assets/TileMap/Dirt/FloorWorldSpaceTexture01.shadergraph
+Assets/Assets/TileMap/Dirt/FloorWorldSpaceTexture01.shadergraph.meta
+Assets/Assets/TileMap/Dirt/Hole.prefab
+Assets/Assets/TileMap/Dirt/Hole.prefab.meta
+Assets/Assets/TileMap/Dirt/Sprite.meta
+Assets/Assets/TileMap/Dirt/TstDirt.mat
+Assets/Assets/TileMap/Dirt/TstDirt.mat.meta
+Assets/Assets/TileMap/Dirt/Wall_R_L_.mat
+Assets/Assets/TileMap/Dirt/Wall_R_L_.mat.meta
+Assets/Assets/TileMap/Dirt/Wall_R_L_WorldSpaceTexture01 2.shadergraph
+Assets/Assets/TileMap/Dirt/Wall_R_L_WorldSpaceTexture01 2.shadergraph.meta
+Assets/Assets/TileMap/Dirt/WallStone.mat
+Assets/Assets/TileMap/Dirt/WallStone.mat.meta
+Assets/Assets/TileMap/Dirt/WallWorldSpaceTexture01 1.shadergraph
+Assets/Assets/TileMap/Dirt/WallWorldSpaceTexture01 1.shadergraph.meta
+Assets/Assets/TileMap/Materials/1213.mat
+Assets/Assets/TileMap/Materials/1213.mat.meta
+Assets/Assets/TileMap/Materials/Dirt Test 10.mat
+Assets/Assets/TileMap/Materials/Dirt Test 10.mat.meta
+Assets/Assets/TileMap/Materials/Dirt Test 11.mat
+Assets/Assets/TileMap/Materials/Dirt Test 11.mat.meta
+Assets/Assets/TileMap/Materials/flower04.mat
+Assets/Assets/TileMap/Materials/flower04.mat.meta
+Assets/Assets/TileMap/Materials/flower05.mat
+Assets/Assets/TileMap/Materials/flower05.mat.meta
+Assets/Assets/TileMap/Materials/flower5.mat
+Assets/Assets/TileMap/Materials/flower5.mat.meta
+Assets/Assets/TileMap/Materials/Hole.mat
+Assets/Assets/TileMap/Materials/Hole.mat.meta
+Assets/Assets/TileMap/Materials/Untitled-4.mat
+Assets/Assets/TileMap/Materials/Untitled-4.mat.meta
+Assets/Assets/TileMap/Materials/Untitled-5.mat
+Assets/Assets/TileMap/Materials/Untitled-5.mat.meta
+Assets/Assets/TileMap/Character.meta
+Assets/Assets/TileMap/Dirt Test 10.png
+Assets/Assets/TileMap/Dirt Test 10.png.meta
+Assets/Assets/TileMap/flower03.png
+Assets/Assets/TileMap/flower03.png.meta
+Assets/Assets/TileMap/flower05.png
+Assets/Assets/TileMap/flower05.png.meta
+Assets/Assets/TileMap/stone.png
+Assets/Assets/TileMap/stone.png.meta
+Assets/Assets/TileMap/stone02.png
+Assets/Assets/TileMap/stone02.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones.meta
+Assets/Assets/Anim.meta
+Assets/Assets/bloom.shadergraph
+Assets/Assets/bloom.shadergraph.meta
+Assets/Assets/DefaultVolumeProfile.asset
+Assets/Assets/DefaultVolumeProfile.asset.meta
+Assets/Assets/Dustmotes Variant.prefab
+Assets/Assets/Dustmotes Variant.prefab.meta
+Assets/Assets/ESC Menu.meta
+Assets/Assets/HUD UI.meta
+Assets/Assets/InputSystem_Actions.inputactions
+Assets/Assets/InputSystem_Actions.inputactions.meta
+Assets/Assets/Itemdata.meta
+Assets/Assets/Main Screen.meta
+Assets/Assets/Material Vegetable.meta
+Assets/Assets/New Material 1.mat
+Assets/Assets/New Material 1.mat.meta
+Assets/Assets/New Material.mat
+Assets/Assets/New Material.mat.meta
+Assets/Assets/Prefabs.meta
+Assets/Assets/Sakura_Cqz.meta
+Assets/Assets/Sakura_noriben.meta
+Assets/Assets/Settings.meta
+Assets/Assets/TextMesh Pro.meta
+Assets/Assets/UniversalRenderPipelineGlobalSettings.asset
+Assets/Assets/UniversalRenderPipelineGlobalSettings.asset.meta
+Assets/Character/Plant/bean2.1.png.meta
+Assets/Character/Plant.meta
+Assets/MaterialOldVegetable/Plant/PlantPrefab.prefab
+Assets/MaterialOldVegetable/Plant/PlantPrefab.prefab.meta
+Assets/MaterialOldVegetable/Plant.meta
+Assets/Scenes/Floor01.unity
+Assets/Scenes/SafeZone.unity
+Assets/Scenes/SafeZone.unity.meta
+Assets/Scripts/Data/InventoryManager.cs
+Assets/Scripts/Data/InventoryManager.cs.meta
+Assets/Scripts/Data/PickupItem.cs
+Assets/Scripts/Data/PickupItem.cs.meta
+Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset
+Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset.meta
+Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset
+Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset.meta
+Assets/Scripts/ItemSO/Seed/Bean_Seed.asset
+Assets/Scripts/ItemSO/Seed/Bean_Seed.asset.meta
+Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset
+Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset.meta
+Assets/Scripts/ItemSO/Malee.meta
+Assets/Scripts/ItemSO/RangedWeapon.meta
+Assets/Scripts/ItemSO/Seed.meta
+Assets/Scripts/Plant/Plant Controller.cs
+Assets/Scripts/Plant/Plant Controller.cs.meta
+Assets/Scripts/PlantSO/BeanData.asset
+Assets/Scripts/PlantSO/BeanData.asset.meta
+Assets/Scripts/Player/PlayerCombat.cs
+Assets/Scripts/Player/PlayerCombat.cs.meta
+Assets/Scripts/Wave/WaveMamager.prefab
+Assets/Scripts/Wave/WaveMamager.prefab.meta
+Assets/Scripts/Weapons/RangedWeapon/Bean.cs
+Assets/Scripts/Weapons/RangedWeapon/Bean.cs.meta
+Assets/Scripts/Weapons/RangedWeapon.meta
+Assets/Scripts/Weapons/WeaponPlatform.cs
+Assets/Scripts/Weapons/WeaponPlatform.cs.meta
+Assets/Scripts/Data.meta
+Assets/Scripts/ItemSlot.cs
+Assets/Scripts/ItemSlot.cs.meta
+Assets/Scripts/ItemSO.meta
+Assets/Scripts/Plant.meta
+Assets/Scripts/PlantSO.meta
+Assets/Scripts/Player.meta
+Assets/Scripts/Wave.meta
+Assets/Scripts/Weapons.meta
+Assets/UI/9Sliced.png
+Assets/UI/9Sliced.png.meta
+Assets/UI/mouse-click-removebg-preview.png
+Assets/UI/mouse-click-removebg-preview.png.meta
+Assets/_Recovery.meta
+Assets/Character.meta
+Assets/Cube (3) 1.prefab
+Assets/Cube (3) 1.prefab.meta
+Assets/Cube (3).prefab
+Assets/Cube (3).prefab.meta
+Assets/Cube (36) Variant.prefab
+Assets/Cube (36) Variant.prefab.meta
+Assets/Gemini_Generated_Image_8w16mx8w16mx8w16 (1)-jukebox-bg-removed.png
+Assets/Gemini_Generated_Image_8w16mx8w16mx8w16 (1)-jukebox-bg-removed.png.meta
+Assets/MaterialOldVegetable.meta
+Assets/New Material 1.mat
+Assets/New Material 1.mat.meta
+Assets/New Material 2.mat
+Assets/New Material 2.mat.meta
+Assets/New Material.mat
+Assets/New Material.mat.meta
+Assets/scene.fbx
+Assets/scene.fbx.meta
+Assets/Scripts.meta
+Assets/UI.meta
+Assets/New Material 1.mat
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.mat
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.mat.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.png
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Glow.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.mat
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.mat.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.png
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects/Sparks_Particles.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_17.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_17.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_18.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_18.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_20.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_20.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_4.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_4.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_7.prefab
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue/Magical_Rock_7.prefab.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs/Blue.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scripts/AddColorEffect.cs
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scripts/AddColorEffect.cs.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Shaders/AdditiveParticles.shader
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Shaders/AdditiveParticles.shader.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Animations.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Effects.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Prefabs.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/ReadMe.pdf
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/ReadMe.pdf.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scenes.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Scripts.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Shaders.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones/Sprites.meta
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Down.anim
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Down.anim.meta
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Up.anim
+Assets/Assets/Anim/Player/Player_Idel/Player_Idel_Up.anim.meta
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Down.anim
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Down.anim.meta
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Side.anim
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Side.anim.meta
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Up.anim
+Assets/Assets/Anim/Player/Player_Walk/Player_Walk_Up.anim.meta
+Assets/Assets/Anim/Player/Player.controller
+Assets/Assets/Anim/Player/Player.controller.meta
+Assets/Assets/Anim/Player/Player_Idel.meta
+Assets/Assets/Anim/Player/Player_Walk.meta
+Assets/Assets/Anim/Player.meta
+Assets/Assets/ESC Menu/Canvas.prefab
+Assets/Assets/ESC Menu/Canvas.prefab.meta
+Assets/Assets/ESC Menu/ESC.unity
+Assets/Assets/ESC Menu/ESC.unity.meta
+Assets/Assets/ESC Menu/PauseMenu.cs
+Assets/Assets/ESC Menu/PauseMenu.cs.meta
+Assets/Assets/HUD UI/Canvas.prefab
+Assets/Assets/HUD UI/Canvas.prefab.meta
+Assets/Assets/HUD UI/Game Manager Bean.prefab
+Assets/Assets/HUD UI/Game Manager Bean.prefab.meta
+Assets/Assets/HUD UI/Game Manager.prefab
+Assets/Assets/HUD UI/Game Manager.prefab.meta
+Assets/Assets/HUD UI/plant.prefab
+Assets/Assets/HUD UI/plant.prefab.meta
+Assets/Assets/HUD UI/Plate.png
+Assets/Assets/HUD UI/Plate.png.meta
+Assets/Assets/HUD UI/Player.png
+Assets/Assets/HUD UI/Player.png.meta
+Assets/Assets/HUD UI/Soul.png
+Assets/Assets/HUD UI/Soul.png.meta
+Assets/Assets/HUD UI/TabMoney.png
+Assets/Assets/HUD UI/TabMoney.png.meta
+Assets/Assets/Itemdata/New Item Data 1.asset
+Assets/Assets/Itemdata/New Item Data 1.asset.meta
+Assets/Assets/Itemdata/New Item Data tomato bean.asset
+Assets/Assets/Itemdata/New Item Data tomato bean.asset.meta
+Assets/Assets/Main Screen/bg.png
+Assets/Assets/Main Screen/bg.png.meta
+Assets/Assets/Main Screen/BG1.png
+Assets/Assets/Main Screen/BG1.png.meta
+Assets/Assets/Main Screen/BGGame.png
+Assets/Assets/Main Screen/BGGame.png.meta
+Assets/Assets/Main Screen/brown.png
+Assets/Assets/Main Screen/brown.png.meta
+Assets/Assets/Main Screen/brown_pressed.png
+Assets/Assets/Main Screen/brown_pressed.png.meta
+Assets/Assets/Main Screen/Dustmotes.prefab
+Assets/Assets/Main Screen/Dustmotes.prefab.meta
+Assets/Assets/Main Screen/logo.png
+Assets/Assets/Main Screen/logo.png.meta
+Assets/Assets/Main Screen/MainMenu.cs
+Assets/Assets/Main Screen/MainMenu.cs.meta
+Assets/Assets/Main Screen/OneLittleFont-Full SDF.asset
+Assets/Assets/Main Screen/OneLittleFont-Full SDF.asset.meta
+Assets/Assets/Main Screen/OneLittleFont-Full.otf
+Assets/Assets/Main Screen/OneLittleFont-Full.otf.meta
+Assets/Assets/Main Screen/PressKey UI.cs
+Assets/Assets/Main Screen/PressKey UI.cs.meta
+Assets/Assets/Main Screen/PulseEffect.cs
+Assets/Assets/Main Screen/PulseEffect.cs.meta
+Assets/Assets/Main Screen/Pumkinmush.png
+Assets/Assets/Main Screen/Pumkinmush.png.meta
+Assets/Assets/Main Screen/tan_inlay.png
+Assets/Assets/Main Screen/tan_inlay.png.meta
+Assets/Assets/Main Screen/yellow.png
+Assets/Assets/Main Screen/yellow.png.meta
+Assets/Assets/Material Vegetable/Materials/2.mat
+Assets/Assets/Material Vegetable/Materials/2.mat.meta
+Assets/Assets/Material Vegetable/Materials/222222.mat
+Assets/Assets/Material Vegetable/Materials/222222.mat.meta
+Assets/Assets/Material Vegetable/Plant/BeanData.asset
+Assets/Assets/Material Vegetable/Plant/BeanData.asset.meta
+Assets/Assets/Material Vegetable/Plant/PlantPrefab.prefab.meta
+Assets/Assets/Material Vegetable/Plant/TomatoData.asset
+Assets/Assets/Material Vegetable/Plant/TomatoData.asset.meta
+Assets/Assets/Material Vegetable/Plant/TomatoPlantPrefab.prefab
+Assets/Assets/Material Vegetable/Plant/TomatoPlantPrefab.prefab.meta
+Assets/Assets/Material Vegetable/1.png
+Assets/Assets/Material Vegetable/1.png.meta
+Assets/Assets/Material Vegetable/2 1.png
+Assets/Assets/Material Vegetable/2 1.png.meta
+Assets/Assets/Material Vegetable/2.png
+Assets/Assets/Material Vegetable/2.png.meta
+Assets/Assets/Material Vegetable/2221.png
+Assets/Assets/Material Vegetable/2221.png.meta
+Assets/Assets/Material Vegetable/222222.png
+Assets/Assets/Material Vegetable/222222.png.meta
+Assets/Assets/Material Vegetable/31fa134182386577.png
+Assets/Assets/Material Vegetable/31fa134182386577.png.meta
+Assets/Assets/Material Vegetable/Bean.prefab
+Assets/Assets/Material Vegetable/Bean.prefab.meta
+Assets/Assets/Material Vegetable/f8f0b67f578987cf.png
+Assets/Assets/Material Vegetable/f8f0b67f578987cf.png.meta
+Assets/Assets/Material Vegetable/flower.mat
+Assets/Assets/Material Vegetable/flower.mat.meta
+Assets/Assets/Material Vegetable/Materials.meta
+Assets/Assets/Material Vegetable/New Material.mat
+Assets/Assets/Material Vegetable/New Material.mat.meta
+Assets/Assets/Material Vegetable/Plant.meta
+Assets/Assets/Material Vegetable/Plant_Bean.prefab
+Assets/Assets/Material Vegetable/Plant_Bean.prefab.meta
+Assets/Assets/Material Vegetable/Plant_tomato.prefab
+Assets/Assets/Material Vegetable/Plant_tomato.prefab.meta
+Assets/Assets/Material Vegetable/Tomato.prefab
+Assets/Assets/Material Vegetable/Tomato.prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Mature_Model_Prefab .prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Mature_Model_Prefab .prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Prefab.prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Prefab.prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Seed_Model_Prefab.prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Seed_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Carrot/Carrot_Sprout_Model_Prefab.prefab
+Assets/Assets/Prefabs/Carrot/Carrot_Sprout_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Enemy/Enemy.prefab
+Assets/Assets/Prefabs/Enemy/Enemy.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean/Bean_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Bean/Bean_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean/Bean_Projectile.prefab
+Assets/Assets/Prefabs/Plant/Bean/Bean_Projectile.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean/Bean_Weapon_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Bean/Bean_Weapon_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Mature_Model_Prefab .prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Mature_Model_Prefab .prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Seed_Model_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Seed_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Sprout_Model_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Carrot/Carrot_Sprout_Model_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Tomato/Tomato_Prefab.prefab
+Assets/Assets/Prefabs/Plant/Tomato/Tomato_Prefab.prefab.meta
+Assets/Assets/Prefabs/Plant/Bean.meta
+Assets/Assets/Prefabs/Plant/Carrot.meta
+Assets/Assets/Prefabs/Plant/Tomato.meta
+Assets/Assets/Prefabs/UI/ItemSlot.prefab
+Assets/Assets/Prefabs/UI/ItemSlot.prefab.meta
+Assets/Assets/Prefabs/Bean.prefab
+Assets/Assets/Prefabs/Bean.prefab.meta
+Assets/Assets/Prefabs/Bean_Projectile.prefab
+Assets/Assets/Prefabs/Bean_Projectile.prefab.meta
+Assets/Assets/Prefabs/C.prefab
+Assets/Assets/Prefabs/C.prefab.meta
+Assets/Assets/Prefabs/Canvas (1).prefab
+Assets/Assets/Prefabs/Canvas (1).prefab.meta
+Assets/Assets/Prefabs/Capsule.prefab
+Assets/Assets/Prefabs/Capsule.prefab.meta
+Assets/Assets/Prefabs/Carrot.meta
+Assets/Assets/Prefabs/Enemy.meta
+Assets/Assets/Prefabs/Plant.meta
+Assets/Assets/Prefabs/Player.prefab
+Assets/Assets/Prefabs/Player.prefab.meta
+Assets/Assets/Prefabs/SeedDrop_BeanSeed.prefab
+Assets/Assets/Prefabs/SeedDrop_BeanSeed.prefab.meta
+Assets/Assets/Prefabs/TutorialsCanvas.prefab
+Assets/Assets/Prefabs/TutorialsCanvas.prefab.meta
+Assets/Assets/Prefabs/UI.meta
+Assets/Assets/Sakura_Cqz/material/sakura_flower 1.mat
+Assets/Assets/Sakura_Cqz/material/sakura_flower 1.mat.meta
+Assets/Assets/Sakura_Cqz/material/sakura_flower.mat
+Assets/Assets/Sakura_Cqz/material/sakura_flower.mat.meta
+Assets/Assets/Sakura_Cqz/material/sakura_stem.mat
+Assets/Assets/Sakura_Cqz/material/sakura_stem.mat.meta
+Assets/Assets/Sakura_Cqz/model/AnyConv.com__563.fbx
+Assets/Assets/Sakura_Cqz/model/AnyConv.com__563.fbx.meta
+Assets/Assets/Sakura_Cqz/model/sakura_cqz 1.fbx
+Assets/Assets/Sakura_Cqz/model/sakura_cqz 1.fbx.meta
+Assets/Assets/Sakura_Cqz/model/sakura_cqz.fbx
+Assets/Assets/Sakura_Cqz/model/sakura_cqz.fbx.meta
+Assets/Assets/Sakura_Cqz/prefab/sakura_cqz.prefab
+Assets/Assets/Sakura_Cqz/prefab/sakura_cqz.prefab.meta
+Assets/Assets/Sakura_Cqz/texture/Materials/sakura_stem.mat
+Assets/Assets/Sakura_Cqz/texture/Materials/sakura_stem.mat.meta
+Assets/Assets/Sakura_Cqz/texture/AnyConv.com__30.fbx
+Assets/Assets/Sakura_Cqz/texture/AnyConv.com__30.fbx.meta
+Assets/Assets/Sakura_Cqz/texture/Materials.meta
+Assets/Assets/Sakura_Cqz/texture/New Material 1.mat
+Assets/Assets/Sakura_Cqz/texture/New Material 1.mat.meta
+Assets/Assets/Sakura_Cqz/texture/New Material.mat
+Assets/Assets/Sakura_Cqz/texture/New Material.mat.meta
+Assets/Assets/Sakura_Cqz/texture/sakura_flower.png
+Assets/Assets/Sakura_Cqz/texture/sakura_flower.png.meta
+Assets/Assets/Sakura_Cqz/texture/sakura_stem.png
+Assets/Assets/Sakura_Cqz/texture/sakura_stem.png.meta
+Assets/Assets/Sakura_Cqz/material.meta
+Assets/Assets/Sakura_Cqz/model.meta
+Assets/Assets/Sakura_Cqz/prefab.meta
+Assets/Assets/Sakura_Cqz/texture.meta
+Assets/Assets/Sakura_noriben/Materials/Material.001.mat
+Assets/Assets/Sakura_noriben/Materials/Material.001.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.002.mat
+Assets/Assets/Sakura_noriben/Materials/Material.002.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.003.mat
+Assets/Assets/Sakura_noriben/Materials/Material.003.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.004.mat
+Assets/Assets/Sakura_noriben/Materials/Material.004.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.005.mat
+Assets/Assets/Sakura_noriben/Materials/Material.005.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.006.mat
+Assets/Assets/Sakura_noriben/Materials/Material.006.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.007.mat
+Assets/Assets/Sakura_noriben/Materials/Material.007.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.008.mat
+Assets/Assets/Sakura_noriben/Materials/Material.008.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.009.mat
+Assets/Assets/Sakura_noriben/Materials/Material.009.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.010.mat
+Assets/Assets/Sakura_noriben/Materials/Material.010.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.011.mat
+Assets/Assets/Sakura_noriben/Materials/Material.011.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.012.mat
+Assets/Assets/Sakura_noriben/Materials/Material.012.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.013.mat
+Assets/Assets/Sakura_noriben/Materials/Material.013.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.014.mat
+Assets/Assets/Sakura_noriben/Materials/Material.014.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.015.mat
+Assets/Assets/Sakura_noriben/Materials/Material.015.mat.meta
+Assets/Assets/Sakura_noriben/Materials/Material.016.mat
+Assets/Assets/Sakura_noriben/Materials/Material.016.mat.meta
+Assets/Assets/Sakura_noriben/Materials/No Name.mat
+Assets/Assets/Sakura_noriben/Materials/No Name.mat.meta
+Assets/Assets/Sakura_noriben/1231.fbx
+Assets/Assets/Sakura_noriben/1231.fbx.meta
+Assets/Assets/Sakura_noriben/Materials.meta
+Assets/Assets/Sakura_noriben/model.fbx
+Assets/Assets/Sakura_noriben/model.fbx.meta
+Assets/Assets/Sakura_noriben/norachan_text.fbx
+Assets/Assets/Sakura_noriben/norachan_text.fbx.meta
+Assets/Assets/Sakura_noriben/SakuraMat.mat
+Assets/Assets/Sakura_noriben/SakuraMat.mat.meta
+Assets/Assets/Sakura_noriben/SakuraNora.prefab
+Assets/Assets/Sakura_noriben/SakuraNora.prefab.meta
+Assets/Assets/Sakura_noriben/SakuraParticle.prefab
+Assets/Assets/Sakura_noriben/SakuraParticle.prefab.meta
+Assets/Assets/Sakura_noriben/SakuraShower.prefab
+Assets/Assets/Sakura_noriben/SakuraShower.prefab.meta
+Assets/Assets/Sakura_noriben/SakurashowerWind.prefab
+Assets/Assets/Sakura_noriben/SakurashowerWind.prefab.meta
+Assets/Assets/Sakura_noriben/SakuraTex.png
+Assets/Assets/Sakura_noriben/SakuraTex.png.meta
+Assets/Assets/Scripts/Camerafollow/CameraFollow.cs
+Assets/Assets/Scripts/Core/Character.cs
+Assets/Assets/Scripts/Core/GameManager.cs
+Assets/Assets/Scripts/Core/IDamageable.cs
+Assets/Assets/Scripts/Data/HotbarController.cs
+Assets/Assets/Scripts/Data/Inventory.cs
+Assets/Assets/Scripts/Data/InventoryDisplay.cs
+Assets/Assets/Scripts/Data/InventorySlot.cs
+Assets/Assets/Scripts/Data/InventoryUIUpdater.cs
+Assets/Assets/Scripts/Enemy/Enemy.cs
+Assets/Assets/Scripts/Enemy/EnemyAttack.cs
+Assets/Assets/Scripts/Enemy/EnemyData.cs
+Assets/Assets/Scripts/Enemy/EnemyMovement.cs
+Assets/Assets/Scripts/Enemy 1/MonsterAI.cs
+Assets/Assets/Scripts/EnemySO/Enemy001.asset
+Assets/Assets/Scripts/EnemySO/Enemy001.asset.meta
+Assets/Assets/Scripts/Item/IteamData.cs
+Assets/Assets/Scripts/Item/SeedDatabase.cs
+Assets/Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset.meta
+Assets/Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset.meta
+Assets/Assets/Scripts/ItemSO/Seed/Bean_Seed.asset.meta
+Assets/Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset.meta
+Assets/Assets/Scripts/ItemSO/003_Carrot.asset
+Assets/Assets/Scripts/ItemSO/003_Carrot.asset.meta
+Assets/Assets/Scripts/ItemSO/BeanData.asset
+Assets/Assets/Scripts/ItemSO/BeanData.asset.meta
+Assets/Assets/Scripts/ItemSO/RangedWeapon.meta
+Assets/Assets/Scripts/ItemSO/Seed.meta
+Assets/Assets/Scripts/ItemSO/tomatoData.asset
+Assets/Assets/Scripts/ItemSO/tomatoData.asset.meta
+Assets/Assets/Scripts/Plant/Farmland.cs
+Assets/Assets/Scripts/Plant/PlantData.cs
+Assets/Assets/Scripts/Plant/PlantSpawner.cs
+Assets/Assets/Scripts/PlantSO/BeanData.asset.meta
+Assets/Assets/Scripts/PlantSO/TomatoData.asset
+Assets/Assets/Scripts/PlantSO/TomatoData.asset.meta
+Assets/Assets/Scripts/Player/PlayerController.cs
+Assets/Assets/Scripts/Player/PlayerMovement.cs
+Assets/Assets/Scripts/UI/UIManager.cs
+Assets/Assets/Scripts/UI/Win.cs
+Assets/Assets/Scripts/Wave/WaveData.cs
+Assets/Assets/Scripts/Wave/WaveMamager.prefab.meta
+Assets/Assets/Scripts/Wave/WaveManager.cs
+Assets/Assets/Scripts/WaveSO/WaveData001.asset
+Assets/Assets/Scripts/WaveSO/WaveData001.asset.meta
+Assets/Assets/Scripts/Weapons/MeleeWeapon/MeleeWeapon.cs
+Assets/Assets/Scripts/Weapons/RangedWeapon/Carrot.cs
+Assets/Assets/Scripts/Weapons/RangedWeapon/Projectile.cs
+Assets/Assets/Scripts/Weapons/RangedWeapon/RangedWeapon.cs
+Assets/Assets/Scripts/Weapons/ItemWorld.cs
+Assets/Assets/Scripts/Weapons/MeleeWeapon.meta
+Assets/Assets/Scripts/Weapons/RangedWeapon.meta
+Assets/Assets/Scripts/Weapons/Weapon.cs
+Assets/Assets/Scripts/Camerafollow.meta
+Assets/Assets/Scripts/Core.meta
+Assets/Assets/Scripts/Data.meta
+Assets/Assets/Scripts/Enemy 1.meta
+Assets/Assets/Scripts/Enemy.meta
+Assets/Assets/Scripts/EnemySO.meta
+Assets/Assets/Scripts/Item.meta
+Assets/Assets/Scripts/ItemSO.meta
+Assets/Assets/Scripts/LevelInitializer.cs
+Assets/Assets/Scripts/Loading Screen.cs
+Assets/Assets/Scripts/Plant.meta
+Assets/Assets/Scripts/PlantSO.meta
+Assets/Assets/Scripts/SceneTeleport.cs
+Assets/Assets/Scripts/TutorialController.cs
+Assets/Assets/Scripts/UI.meta
+Assets/Assets/Scripts/Wave.meta
+Assets/Assets/Scripts/WaveSO.meta
+Assets/Assets/Scripts/Weapons.meta
+Assets/Assets/Settings/Scenes/URP2DSceneTemplate.unity
+Assets/Assets/Settings/Scenes/URP2DSceneTemplate.unity.meta
+Assets/Assets/Settings/Lit2DSceneTemplate.scenetemplate
+Assets/Assets/Settings/Lit2DSceneTemplate.scenetemplate.meta
+Assets/Assets/Settings/Renderer2D.asset
+Assets/Assets/Settings/Renderer2D.asset.meta
+Assets/Assets/Settings/Scenes.meta
+Assets/Assets/Settings/UniversalRP.asset
+Assets/Assets/Settings/UniversalRP.asset.meta
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+Assets/Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset
+Assets/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+Assets/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta
+Assets/Assets/TextMesh Pro/Resources/Fonts & Materials.meta
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+Assets/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta
+Assets/Assets/TextMesh Pro/Resources/Sprite Assets.meta
+Assets/Assets/TextMesh Pro/Resources/Style Sheets.meta
+Assets/Assets/TextMesh Pro/Resources/TMP Settings.asset
+Assets/Assets/TextMesh Pro/Resources/TMP Settings.asset.meta
+Assets/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+Assets/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+Assets/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta
+Assets/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+Assets/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+Assets/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.json
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.json.meta
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.png
+Assets/Assets/TextMesh Pro/Sprites/EmojiOne.png.meta
+Assets/Assets/TextMesh Pro/Fonts.meta
+Assets/Assets/TextMesh Pro/Resources.meta
+Assets/Assets/TextMesh Pro/Shaders.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack.png
+Assets/Assets/TileMap/Character/Attack/BeanAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack.prefab
+Assets/Assets/TileMap/Character/Attack/BeanAttack.prefab.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack0.1.png
+Assets/Assets/TileMap/Character/Attack/BeanAttack0.1.png.meta
+Assets/Assets/TileMap/Character/Attack/BeanAttack1.png
+Assets/Assets/TileMap/Character/Attack/BeanAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/CarrotAttack.png
+Assets/Assets/TileMap/Character/Attack/CarrotAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/CarrotAttack1.png
+Assets/Assets/TileMap/Character/Attack/CarrotAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack.png
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack1.png
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack2.png
+Assets/Assets/TileMap/Character/Attack/LongbeenAttack2.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.prefab
+Assets/Assets/TileMap/Character/Attack/TomatoAttack.prefab.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack1.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack1.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack2.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack2.png.meta
+Assets/Assets/TileMap/Character/Attack/TomatoAttack3.png
+Assets/Assets/TileMap/Character/Attack/TomatoAttack3.png.meta
+Assets/Assets/TileMap/Character/FinalMC/IconMC.png
+Assets/Assets/TileMap/Character/FinalMC/IconMC.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown01.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown01.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown02.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown02.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown03.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown03.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkDown04.png
+Assets/Assets/TileMap/Character/FinalMC/WalkDown04.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp01.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp01.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp02.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp02.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp03.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp03.png.meta
+Assets/Assets/TileMap/Character/FinalMC/WalkUp04.png
+Assets/Assets/TileMap/Character/FinalMC/WalkUp04.png.meta
+Assets/Assets/TileMap/Character/MC/Image.controller
+Assets/Assets/TileMap/Character/MC/Image.controller.meta
+Assets/Assets/TileMap/Character/MC/TipAnimation.anim
+Assets/Assets/TileMap/Character/MC/TipAnimation.anim.meta
+Assets/Assets/TileMap/Character/MC/WalkUp01.png.meta
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV1.png
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV1.png.meta
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV2.png
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV2.png.meta
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV3.png
+Assets/Assets/TileMap/Character/Monsters/SlimeV2LV3.png.meta
+Assets/Assets/TileMap/Character/Plant/bean0.1.png
+Assets/Assets/TileMap/Character/Plant/bean0.1.png.meta
+Assets/Assets/TileMap/Character/Plant/bean0.1.prefab
+Assets/Assets/TileMap/Character/Plant/bean0.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/bean1.1.png
+Assets/Assets/TileMap/Character/Plant/bean1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/bean1.1.prefab
+Assets/Assets/TileMap/Character/Plant/bean1.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/bean2.1.png
+Assets/Assets/TileMap/Character/Plant/bean2.1.prefab
+Assets/Assets/TileMap/Character/Plant/bean2.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/carrot1.1.png
+Assets/Assets/TileMap/Character/Plant/carrot1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/carrot2.1.png
+Assets/Assets/TileMap/Character/Plant/carrot2.1.png.meta
+Assets/Assets/TileMap/Character/Plant/carrotV.2.png
+Assets/Assets/TileMap/Character/Plant/carrotV.2.png.meta
+Assets/Assets/TileMap/Character/Plant/carrotV.2.prefab
+Assets/Assets/TileMap/Character/Plant/carrotV.2.prefab.meta
+Assets/Assets/TileMap/Character/Plant/long_bean1.1.png
+Assets/Assets/TileMap/Character/Plant/long_bean1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/long_bean2.1.png
+Assets/Assets/TileMap/Character/Plant/long_bean2.1.png.meta
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.png
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.png.meta
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.prefab
+Assets/Assets/TileMap/Character/Plant/long_beanV.2.prefab.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.png
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.png.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.prefab
+Assets/Assets/TileMap/Character/Plant/Tomato_seed0.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.png
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.png.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.prefab
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg1.1.prefab.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.png
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.png.meta
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.prefab
+Assets/Assets/TileMap/Character/Plant/Tomato_Veg2.1.prefab.meta
+Assets/Assets/TileMap/Character/Attack.meta
+Assets/Assets/TileMap/Character/FinalMC.meta
+Assets/Assets/TileMap/Character/Monsters.meta
+Assets/Assets/TileMap/Character/Plant.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test 1.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test 1.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_02.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_02.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_03.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_03.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_04.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_04.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_05.png
+Assets/Assets/TileMap/Dirt/Sprite/Dirt_Test_05.png.meta
+Assets/Assets/TileMap/Dirt/Sprite/หิน.png
+Assets/Assets/TileMap/Dirt/Sprite/หิน.png.meta
+Assets/Assets/TileMap/Dirt/DirtWet.mat
+Assets/Assets/TileMap/Dirt/DirtWet.mat.meta
+Assets/Assets/TileMap/Dirt/FloorWorldSpaceTexture01.shadergraph
+Assets/Assets/TileMap/Dirt/FloorWorldSpaceTexture01.shadergraph.meta
+Assets/Assets/TileMap/Dirt/Hole.prefab
+Assets/Assets/TileMap/Dirt/Hole.prefab.meta
+Assets/Assets/TileMap/Dirt/Sprite.meta
+Assets/Assets/TileMap/Dirt/TstDirt.mat
+Assets/Assets/TileMap/Dirt/TstDirt.mat.meta
+Assets/Assets/TileMap/Dirt/Wall_R_L_.mat
+Assets/Assets/TileMap/Dirt/Wall_R_L_.mat.meta
+Assets/Assets/TileMap/Dirt/Wall_R_L_WorldSpaceTexture01 2.shadergraph
+Assets/Assets/TileMap/Dirt/Wall_R_L_WorldSpaceTexture01 2.shadergraph.meta
+Assets/Assets/TileMap/Dirt/WallStone.mat
+Assets/Assets/TileMap/Dirt/WallStone.mat.meta
+Assets/Assets/TileMap/Dirt/WallWorldSpaceTexture01 1.shadergraph
+Assets/Assets/TileMap/Dirt/WallWorldSpaceTexture01 1.shadergraph.meta
+Assets/Assets/TileMap/Materials/1213.mat
+Assets/Assets/TileMap/Materials/1213.mat.meta
+Assets/Assets/TileMap/Materials/Dirt Test 10.mat
+Assets/Assets/TileMap/Materials/Dirt Test 10.mat.meta
+Assets/Assets/TileMap/Materials/Dirt Test 11.mat
+Assets/Assets/TileMap/Materials/Dirt Test 11.mat.meta
+Assets/Assets/TileMap/Materials/flower04.mat
+Assets/Assets/TileMap/Materials/flower04.mat.meta
+Assets/Assets/TileMap/Materials/flower05.mat
+Assets/Assets/TileMap/Materials/flower05.mat.meta
+Assets/Assets/TileMap/Materials/flower5.mat
+Assets/Assets/TileMap/Materials/flower5.mat.meta
+Assets/Assets/TileMap/Materials/Hole.mat
+Assets/Assets/TileMap/Materials/Hole.mat.meta
+Assets/Assets/TileMap/Materials/Untitled-4.mat
+Assets/Assets/TileMap/Materials/Untitled-4.mat.meta
+Assets/Assets/TileMap/Materials/Untitled-5.mat
+Assets/Assets/TileMap/Materials/Untitled-5.mat.meta
+Assets/Assets/TileMap/Character.meta
+Assets/Assets/TileMap/Dirt Test 10.png
+Assets/Assets/TileMap/Dirt Test 10.png.meta
+Assets/Assets/TileMap/flower03.png
+Assets/Assets/TileMap/flower03.png.meta
+Assets/Assets/TileMap/flower05.png
+Assets/Assets/TileMap/flower05.png.meta
+Assets/Assets/TileMap/stone.png
+Assets/Assets/TileMap/stone.png.meta
+Assets/Assets/TileMap/stone02.png
+Assets/Assets/TileMap/stone02.png.meta
+Assets/Assets/2D_Handpainted_Magical_Rocks_and_Stones.meta
+Assets/Assets/Anim.meta
+Assets/Assets/bloom.shadergraph
+Assets/Assets/bloom.shadergraph.meta
+Assets/Assets/DefaultVolumeProfile.asset
+Assets/Assets/DefaultVolumeProfile.asset.meta
+Assets/Assets/Dustmotes Variant.prefab
+Assets/Assets/Dustmotes Variant.prefab.meta
+Assets/Assets/ESC Menu.meta
+Assets/Assets/HUD UI.meta
+Assets/Assets/InputSystem_Actions.inputactions
+Assets/Assets/InputSystem_Actions.inputactions.meta
+Assets/Assets/Itemdata.meta
+Assets/Assets/Main Screen.meta
+Assets/Assets/Material Vegetable.meta
+Assets/Assets/New Material 1.mat
+Assets/Assets/New Material 1.mat.meta
+Assets/Assets/New Material.mat
+Assets/Assets/New Material.mat.meta
+Assets/Assets/Prefabs.meta
+Assets/Assets/Sakura_Cqz.meta
+Assets/Assets/Sakura_noriben.meta
+Assets/Assets/Settings.meta
+Assets/Assets/TextMesh Pro.meta
+Assets/Assets/UniversalRenderPipelineGlobalSettings.asset
+Assets/Assets/UniversalRenderPipelineGlobalSettings.asset.meta
+Assets/Character/Plant/bean2.1.png.meta
+Assets/Character/Plant.meta
+Assets/MaterialOldVegetable/Plant/PlantPrefab.prefab
+Assets/MaterialOldVegetable/Plant/PlantPrefab.prefab.meta
+Assets/MaterialOldVegetable/Plant.meta
+Assets/Scenes/Floor01.unity
+Assets/Scenes/SafeZone.unity
+Assets/Scenes/SafeZone.unity.meta
+Assets/Scripts/Data/InventoryManager.cs
+Assets/Scripts/Data/InventoryManager.cs.meta
+Assets/Scripts/Data/PickupItem.cs
+Assets/Scripts/Data/PickupItem.cs.meta
+Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset
+Assets/Scripts/ItemSO/Malee/_Carrot_Weapon.asset.meta
+Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset
+Assets/Scripts/ItemSO/RangedWeapon/Bean_Weapon.asset.meta
+Assets/Scripts/ItemSO/Seed/Bean_Seed.asset
+Assets/Scripts/ItemSO/Seed/Bean_Seed.asset.meta
+Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset
+Assets/Scripts/ItemSO/Seed/Carrot_Seed.asset.meta
+Assets/Scripts/ItemSO/Malee.meta
+Assets/Scripts/ItemSO/RangedWeapon.meta
+Assets/Scripts/ItemSO/Seed.meta
+Assets/Scripts/Plant/Plant Controller.cs
+Assets/Scripts/Plant/Plant Controller.cs.meta
+Assets/Scripts/PlantSO/BeanData.asset
+Assets/Scripts/PlantSO/BeanData.asset.meta
+Assets/Scripts/Player/PlayerCombat.cs
+Assets/Scripts/Player/PlayerCombat.cs.meta
+Assets/Scripts/Wave/WaveMamager.prefab
+Assets/Scripts/Wave/WaveMamager.prefab.meta
+Assets/Scripts/Weapons/RangedWeapon/Bean.cs
+Assets/Scripts/Weapons/RangedWeapon/Bean.cs.meta
+Assets/Scripts/Weapons/RangedWeapon.meta
+Assets/Scripts/Weapons/WeaponPlatform.cs
+Assets/Scripts/Weapons/WeaponPlatform.cs.meta
+Assets/Scripts/Data.meta
+Assets/Scripts/ItemSlot.cs
+Assets/Scripts/ItemSlot.cs.meta
+Assets/Scripts/ItemSO.meta
+Assets/Scripts/Plant.meta
+Assets/Scripts/PlantSO.meta
+Assets/Scripts/Player.meta
+Assets/Scripts/Wave.meta
+Assets/Scripts/Weapons.meta
+Assets/UI/9Sliced.png
+Assets/UI/9Sliced.png.meta
+Assets/UI/mouse-click-removebg-preview.png
+Assets/UI/mouse-click-removebg-preview.png.meta
+Assets/_Recovery.meta
+Assets/Character.meta
+Assets/Cube (3) 1.prefab
+Assets/Cube (3) 1.prefab.meta
+Assets/Cube (3).prefab
+Assets/Cube (3).prefab.meta
+Assets/Cube (36) Variant.prefab
+Assets/Cube (36) Variant.prefab.meta
+Assets/Gemini_Generated_Image_8w16mx8w16mx8w16 (1)-jukebox-bg-removed.png
+Assets/Gemini_Generated_Image_8w16mx8w16mx8w16 (1)-jukebox-bg-removed.png.meta
+Assets/MaterialOldVegetable.meta
+Assets/New Material 1.mat.meta
+Assets/New Material 2.mat
+Assets/New Material 2.mat.meta
+Assets/New Material.mat
+Assets/New Material.mat.meta
+Assets/scene.fbx
+Assets/scene.fbx.meta
+Assets/Scripts.meta
+Assets/UI.meta
+Assets/UI.meta
+Assets/UI/9Sliced.png
+Assets/UI/9Sliced.png.meta
+Assets/UI/mouse-click-removebg-preview.png
+Assets/UI/mouse-click-removebg-preview.png.meta
+Assets/_Recovery.meta
+Assets/Cube (3) 1.prefab
+Assets/Cube (3) 1.prefab.meta
+Assets/Cube (3).prefab
+Assets/Cube (3).prefab.meta
+Assets/Cube (36) Variant.prefab
+Assets/Cube (36) Variant.prefab.meta
+Assets/Gemini_Generated_Image_8w16mx8w16mx8w16 (1)-jukebox-bg-removed.png
+Assets/Gemini_Generated_Image_8w16mx8w16mx8w16 (1)-jukebox-bg-removed.png.meta
+Assets/New Material 1.mat
+Assets/New Material 1.mat.meta
+Assets/New Material 2.mat
+Assets/New Material 2.mat.meta
+Assets/New Material.mat
+Assets/New Material.mat.meta
+Assets/scene.fbx
+Assets/scene.fbx.meta
