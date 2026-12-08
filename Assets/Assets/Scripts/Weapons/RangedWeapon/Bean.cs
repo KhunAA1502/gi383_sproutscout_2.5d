@@ -3,7 +3,6 @@ using UnityEngine;
 public class Bean : RangedWeapon
 {
     private int ammo = 3;
-    private float nextFireTime;
 
     // ฟังก์ชันที่ PlayerCombat.cs จะเป็นคนเรียกใช้
     public void SetupSentry(int healthFromData)
@@ -71,7 +70,8 @@ public class Bean : RangedWeapon
         {
             // ยิงไปยังทิศทางศัตรู
             float distance = Vector3.Distance(throwPoint.position, target.position);
-            proj.Launch(direction, Mathf.Clamp(distance, 5f, detectRange)); 
+            proj.Launch(direction, Mathf.Clamp(distance * 10f, 5f, detectRange));
+            PlayShootSfx();
         }
 
         ammo--;
