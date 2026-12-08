@@ -104,3 +104,39 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+Assets/Materials/Material.001.mat
+Assets/Materials/Material.001.mat.meta
+Assets/Materials/Material.mat
+Assets/Materials/Material.mat.meta
+Assets/Prefabs/Enemy/Enemy.prefab
+Assets/prop3D/Pole.fbx
+Assets/prop3D/Pole.fbx.meta
+Assets/prop3D/pole.mat
+Assets/prop3D/pole.mat.meta
+Assets/prop3D/rock.mat
+Assets/prop3D/rock.mat.meta
+Assets/prop3D/Rock3.fbx
+Assets/prop3D/Rock3.fbx.meta
+Assets/prop3D/Rock5.fbx
+Assets/prop3D/Rock5.fbx.meta
+Assets/Scenes/Floor01.unity
+Assets/Scenes/SafeZone.unity
+Assets/Scripts/Player/PlayerCombat.cs
+Assets/Scripts/WaveSO/WaveData001.asset
+Assets/Scripts/Weapons/RangedWeapon/Bean.cs
+Assets/Scripts/Weapons/WeaponPlatform.cs
+Assets/Scripts/BenchmarkSetup.cs
+Assets/Scripts/BenchmarkSetup.cs.meta
+Assets/Scripts/BenchmarkShortcutController.cs
+Assets/Scripts/BenchmarkShortcutController.cs.meta
+Assets/Scripts/BenchmarkTickBehaviour.cs
+Assets/Scripts/BenchmarkTickBehaviour.cs.meta
+Assets/Scripts/InGameCommandConsole.cs
+Assets/Scripts/InGameCommandConsole.cs.meta
+Assets/Settings/Build Profiles/Windows.asset
+Assets/Settings/Build Profiles/Windows.asset.meta
+Assets/Settings/Build Profiles.meta
+Assets/Materials.meta
+Assets/prop3D.meta
+gi383_sproutscout_2.5d/
+ProjectSettings/ProjectSettings.asset
